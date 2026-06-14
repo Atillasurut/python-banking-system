@@ -12,7 +12,7 @@ This project allows users to create accounts, log in, deposit, withdraw, transfe
 - 💰 Deposit and withdraw money  
 - 🔄 Transfer funds between accounts  
 - 📊 Transaction history with timestamps  
-- 🌍 Multi-currency support (USD, EURO, TL) with conversion rates  
+- 🌍 Multi-currency support (USD, EUR, TL) with conversion rates  
 - 💸 Interest calculation system  
 - 🧾 Monthly fee system  
 - 💾 Persistent data storage using `pickle`  
@@ -26,9 +26,11 @@ Make sure you have **Python 3.7+** installed.
 
 ### 2. Clone the repository and enter project folder
 
+```bash
 git clone https://github.com/YOUR_USERNAME/python-banking-system.git
 cd python-banking-system
 
-### 3.Run the program
-python bank.py
+### 3. Run the program
+
 ```bash
+python bank.py
